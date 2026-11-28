@@ -1,0 +1,6 @@
+{
+  "name": "AI Employee Performance & Attrition Prediction System",
+  "description": "Enterprise HR Analytics platform with predictive AI capabilities, interactive dashboards, real-time metrics, employee management, and intelligent retention forecasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
